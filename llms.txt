@@ -1,0 +1,49 @@
+# GroupDocs.Merger for Python via .NET - code examples
+
+> Runnable Python examples for GroupDocs.Merger for Python via .NET (`groupdocs-merger-net` on PyPI): join documents into one, split them, and extract, remove, move, swap and rotate their pages in Word, Excel, PowerPoint, PDF, Visio, OneNote, OpenDocument, eBook, web, image, text and archive formats, on premises, with no Microsoft Office or Adobe Acrobat.
+
+## Key Features
+
+- Join whole documents or selected pages, and place images one below another or side by side
+- Join spreadsheets as worksheets or as the rows of one worksheet
+- Split by pages or intervals, into single-page files, and text files by lines
+- Extract, remove, move, swap and rotate pages, and change their orientation
+- Add, change and remove document passwords
+- Render page previews to files or to memory (`io.BytesIO`)
+- Choose which external resources a document may load
+- Merge, split, extract and remove pages from the shell with the `groupdocs-merger` command
+- Windows, Linux and macOS, Python 3.5-3.14; runs on cloud VMs and containers
+
+## Install
+
+```bash
+pip install groupdocs-merger-net
+```
+
+pip also installs `groupdocs-shared-net`. The examples need Python 3.6 or later (`Examples/requirements.txt`).
+
+## Code Snippet
+
+```python
+from groupdocs.merger import Merger
+
+with Merger("report.pdf") as merger:
+    merger.join("appendix.pdf")
+    merger.save("combined.pdf")
+```
+
+## AI Search Tags
+
+python pdf merger, merge pdf python, split pdf python, merge docx python, combine documents python, extract pdf pages python, rotate pdf pages python, document page manipulation api, on-premise document merger, groupdocs merger python
+
+## Docs & Links
+
+- Documentation: https://docs.groupdocs.com/merger/python-net/
+- Supported formats: https://docs.groupdocs.com/merger/python-net/supported-document-formats/
+- API reference: https://reference.groupdocs.com/merger/python-net/
+- Releases: https://releases.groupdocs.com/merger/python-net/
+- PyPI: https://pypi.org/project/groupdocs-merger-net/
+- AGENTS.md (this repository; the same file ships inside the package)
+- Full documentation for LLMs: https://docs.groupdocs.com/merger/python-net/llms-full.txt
+- Documentation MCP server: https://docs.groupdocs.com/mcp
+- GroupDocs.Merger MCP server: https://docs.groupdocs.com/merger/mcp/
