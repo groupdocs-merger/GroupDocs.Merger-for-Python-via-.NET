@@ -2,9 +2,9 @@ from groupdocs.merger import Merger
 from groupdocs.merger.domain.options import PreviewOptions, PreviewMode
 
 def generate_page_previews():
-    # Callback: called once per requested page; must return a writable FILE stream
+    # Callback: called once per requested page; returns a writable stream
     def create_page_stream(page_number):
-        # Open a file for writing — do NOT return BytesIO here
+        # Open a file for writing (an io.BytesIO works too)
         return open(f"./page-{page_number}.png", "wb")
 
     # Load the source document
