@@ -91,11 +91,16 @@ Examples/**/*.md
 Examples/**/*.txt
 # ...but not the dependency list the Dockerfile and the CI workflow install from
 !Examples/requirements.txt
-Examples/**/output/
-Examples/**/content/
-Examples/**/images/
+Examples/**/output/*
+Examples/**/content/*
+Examples/**/images/*
 
 # Sample inputs, not output (copied from the docs' _sample_files)
+!Examples/developer-guide/merge/images/input.jpg
+!Examples/developer-guide/merge/images/input2.jpg
 !Examples/developer-guide/merge/text/input.txt
 !Examples/developer-guide/merge/text/input2.txt
 !Examples/developer-guide/single-document-operations/split-text-file/input.txt
+
+# Example scripts in a folder named like an output folder above
+!Examples/developer-guide/merge/images/merge_image_documents.py
